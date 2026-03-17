@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Project>
+  <Type Name="pb"/>
+  <Application Name="genapp"/>
+  <Libraries AppEntry="genapp.pbl">
+    <Library Path="genapp.pbl"/>
+  </Libraries>
+</Project>
